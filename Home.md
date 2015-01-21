@@ -42,9 +42,11 @@ servicio SAMBA.
 
 ## Distribución de GNU/Linux recomendada
 
-Este script ha sido diseñado en GNU/Linux Ubuntu 10.10. 
+Este script fue diseñado en GNU/Linux Ubuntu 10.10. 
 
 Se recomienda su utilización en distribuciones derivadas de Debian y Ubuntu (a partir de versión 10.10)
+
+Comprobada su funcionalidad en Debian y Ubuntu posteriores (hasta versión 14.10 - Utopic Unicorn)
 
 ## Instalación
 
